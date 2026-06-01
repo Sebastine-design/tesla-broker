@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/tesla-broker/static/css/main.30db8c56.css",
+    "main.js": "/tesla-broker/static/js/main.48f14a81.js",
+    "static/js/453.0f16c2d6.chunk.js": "/tesla-broker/static/js/453.0f16c2d6.chunk.js",
+    "static/media/hero.jpg": "/tesla-broker/static/media/hero.926addc039c0663c568d.jpg",
+    "static/media/model-x.jpg": "/tesla-broker/static/media/model-x.0e236ce7e4cc10a12f69.jpg",
+    "static/media/model-y.jpg": "/tesla-broker/static/media/model-y.02b4683656c51a03115b.jpg",
+    "static/media/model-s.jpg": "/tesla-broker/static/media/model-s.00571c448930afa61b17.jpg",
+    "static/media/model-3.jpg": "/tesla-broker/static/media/model-3.a1f26f1983830478ef96.jpg",
+    "static/media/roadster.jpg": "/tesla-broker/static/media/roadster.babfb00ecce1b672becf.jpg",
+    "static/media/cybertruck.jpg": "/tesla-broker/static/media/cybertruck.8692b1abd07eed19f622.jpg",
+    "index.html": "/tesla-broker/index.html",
+    "main.30db8c56.css.map": "/tesla-broker/static/css/main.30db8c56.css.map",
+    "main.48f14a81.js.map": "/tesla-broker/static/js/main.48f14a81.js.map",
+    "453.0f16c2d6.chunk.js.map": "/tesla-broker/static/js/453.0f16c2d6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.30db8c56.css",
+    "static/js/main.48f14a81.js"
+  ]
+}
